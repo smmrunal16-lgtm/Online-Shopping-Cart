@@ -11,7 +11,7 @@ public class Main {
         loadProducts();
 
         System.out.println("========================================");
-        System.out.println("       WELCOME TO JAVA SHOPPING");
+        System.out.println("        WELCOME TO ONLINE SHOPPING");
         System.out.println("========================================");
 
         boolean running = true;
