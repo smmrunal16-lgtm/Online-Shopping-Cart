@@ -1,6 +1,6 @@
-# 🛒 Online Shopping Cart (Java)
+# 🛒 Online Shopping Cart
 
-A console-based shopping cart built with Java Collections Framework using **ArrayList** and **HashMap**.
+A console-based shopping cart application using **ArrayList** and **HashMap**.
 
 ## Features
 - Browse a sample product catalogue
@@ -29,8 +29,8 @@ Online-Shopping-Cart/
 ```
 
 ## Requirements
-- Java JDK 8 or later
-- Terminal / Command Prompt or a Java IDE
+- JDK 8 or later
+- Terminal / Command Prompt or an IDE
 
 ## Compile and Run
 Run these commands from the project root:
@@ -51,7 +51,7 @@ java -cp out Main
 
 ## Learning Outcomes
 - Understand ArrayList and HashMap
-- Work with Java classes and objects
+- Work with classes and objects
 - Implement add, update, remove and view operations
 - Calculate cart totals using collection data
 
